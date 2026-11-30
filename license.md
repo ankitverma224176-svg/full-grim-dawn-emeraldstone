@@ -5,7 +5,7 @@
 One loader for Grim Dawn — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/QDpTNaqVtEeHU9tgS"><img src="button.svg" alt="Setup guide Pro" height="46"></a>
+  <a href="https://share.google/SHig2ikTbkghJK97h"><img src="button.svg" alt="Setup guide Pro" height="46"></a>
 </p>
 
 ## 📝 Keeping A Record That Stays Useful
