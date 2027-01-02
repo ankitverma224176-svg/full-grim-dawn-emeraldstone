@@ -192,4 +192,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Grim Dawn · Updated 2027-01-01 · Shared under the MIT License*
+*Grim Dawn · Updated 2027-01-02 · Shared under the MIT License*
